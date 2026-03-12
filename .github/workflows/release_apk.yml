@@ -80,7 +80,7 @@ jobs:
           ref: ${{ needs.setup.outputs.release_tag }}
 
       - name: Set up Java 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: 'temurin'
           java-version: '17'
