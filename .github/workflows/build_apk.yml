@@ -142,7 +142,7 @@ jobs:
       # Upload each ABI as its own artifact so they can be downloaded individually
       - name: Upload universal APK
         if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.upload_artifacts == 'true' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ env.APK_PREFIX }}_universal
           path: ${{ env.APK_DIR }}/${{ env.APK_PREFIX }}_universal.apk
@@ -151,7 +151,7 @@ jobs:
 
       - name: Upload arm64-v8a APK
         if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.upload_artifacts == 'true' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ env.APK_PREFIX }}_arm64-v8a
           path: ${{ env.APK_DIR }}/${{ env.APK_PREFIX }}_arm64-v8a.apk
@@ -159,7 +159,7 @@ jobs:
 
       - name: Upload armeabi-v7a APK
         if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.upload_artifacts == 'true' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ env.APK_PREFIX }}_armeabi-v7a
           path: ${{ env.APK_DIR }}/${{ env.APK_PREFIX }}_armeabi-v7a.apk
@@ -167,7 +167,7 @@ jobs:
 
       - name: Upload x86_64 APK
         if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.upload_artifacts == 'true' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ env.APK_PREFIX }}_x86_64
           path: ${{ env.APK_DIR }}/${{ env.APK_PREFIX }}_x86_64.apk
@@ -175,7 +175,7 @@ jobs:
 
       - name: Upload x86 APK
         if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.upload_artifacts == 'true' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ env.APK_PREFIX }}_x86
           path: ${{ env.APK_DIR }}/${{ env.APK_PREFIX }}_x86.apk
@@ -183,7 +183,7 @@ jobs:
 
       - name: Upload checksums
         if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.upload_artifacts == 'true' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ env.APK_PREFIX }}_sha256sums
           path: ${{ env.APK_DIR }}/${{ env.APK_PREFIX }}_sha256sums.txt
