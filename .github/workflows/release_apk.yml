@@ -145,7 +145,7 @@ jobs:
 
       # Store built APKs so the release job can pick them up
       - name: Stage APKs for release
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: release-apks-${{ matrix.package_variant }}
           path: |
