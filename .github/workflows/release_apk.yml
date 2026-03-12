@@ -75,7 +75,7 @@ jobs:
 
     steps:
       - name: Checkout tag ${{ needs.setup.outputs.release_tag }}
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: ${{ needs.setup.outputs.release_tag }}
 
@@ -167,7 +167,7 @@ jobs:
 
     steps:
       - name: Checkout (for release notes)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
 
